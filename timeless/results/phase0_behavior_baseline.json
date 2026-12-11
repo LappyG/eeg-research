@@ -1,0 +1,103 @@
+{
+ "n_trials": 17770,
+ "n_subjects": 27,
+ "trials_per_subject": [
+  605.0,
+  664.0,
+  672.0
+ ],
+ "durations_ms": [
+  400,
+  566,
+  800,
+  1200,
+  1697,
+  2400
+ ],
+ "median_trials_per_subject_cond_duration_cell": 56.0,
+ "median_within_cell_sd_ms": 148.88130231506048,
+ "mean_abs_error_ms": 199.59151485754953,
+ "insample_R2_cell_means": {
+  "duration": 0.2502800318692301,
+  "duration+cond": 0.28004114111609124,
+  "subject+duration+cond": 0.48233473870270027
+ },
+ "error_mean_sd_by_cond_duration": {
+  "BR_400": [
+   188.80561154377614,
+   118.70796571574284
+  ],
+  "BR_566": [
+   136.61545549705718,
+   99.91582702803348
+  ],
+  "BR_800": [
+   71.46117518347891,
+   115.61539734140253
+  ],
+  "BR_1200": [
+   239.24255641954232,
+   214.85921872313898
+  ],
+  "BR_1697": [
+   106.2341728111364,
+   221.35940170434415
+  ],
+  "BR_2400": [
+   -92.77398023387192,
+   267.13439222491894
+  ],
+  "IR_400": [
+   223.85643008994748,
+   190.31212099555802
+  ],
+  "IR_566": [
+   211.15841119214699,
+   175.43228417868357
+  ],
+  "IR_800": [
+   184.3380906699581,
+   156.79724706812826
+  ],
+  "IR_1200": [
+   142.74947997446526,
+   187.6876297987118
+  ],
+  "IR_1697": [
+   51.95966846822425,
+   219.9694594631444
+  ],
+  "IR_2400": [
+   -170.60604137482832,
+   280.5233489739238
+  ]
+ },
+ "LOSO_behaviour_baselines": {
+  "duration_only": {
+   "R2_raw": 0.23851669134874653,
+   "R2_after_removing_subject_means": 0.25927969411674356
+  },
+  "duration+condition+block_order": {
+   "R2_raw": 0.23774613188591365,
+   "R2_after_removing_subject_means": 0.2584632239303699
+  },
+  "+previous_duration": {
+   "R2_raw": 0.25723595401419386,
+   "R2_after_removing_subject_means": 0.2790095846503726
+  },
+  "+previous_duration+previous_reproduction": {
+   "R2_raw": 0.2717026313343257,
+   "R2_after_removing_subject_means": 0.2784577936960929
+  },
+  "+trial_index": {
+   "R2_raw": 0.2723090186240008,
+   "R2_after_removing_subject_means": 0.2793094783492478
+  }
+ },
+ "residual_after_cell_means": {
+  "variance_ms2": 38108.88698231481,
+  "sd_ms": 195.21497632690688,
+  "between_subject_share": 0.08296249084185708
+ },
+ "lag1_autocorr_subject_centered_residual": 0.07781340195122377
+}

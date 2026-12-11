@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.python/
+.pytest_cache/
+.mpl/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+ubm-interpretability/vendor/
+ubm-interpretability/data/raw/
+ubm-interpretability/data/processed/
+ubm-interpretability/results/
+timeless/data/behavior/
